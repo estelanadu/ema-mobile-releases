@@ -10,8 +10,8 @@ Official APK release repository and distribution hub for the **EMA (Elanadu Mark
 
 | Release Type | Version | Date |
 |---|---|---|
-| Global Release | 1.1.2+9 | Dec 18, 2026 |
+| Global Release | 1.1.5+11 | Dec 23, 2026 |
 
 ## Latest Version
 
-**Version:** 1.1.2+9
+**Version:** 1.1.5+11
